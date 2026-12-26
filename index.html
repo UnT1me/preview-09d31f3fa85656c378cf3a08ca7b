@@ -229,10 +229,9 @@ nav a[aria-current]{color:var(--red)}
 nav a[aria-current]:after{position:absolute;content:"";background:var(--red);height:3px;left:0;right:0;bottom:2px;border-radius:2px}
 .intro{padding-block:clamp(46px,5vw,84px)}
 .art{width:111%;margin-left:0}
-.wheel{transform-origin:0 0;animation:turn 12s linear infinite}
+.wheel{transform-origin:0 0}
 .orbit{animation:trace 12s linear infinite}
 .measure{stroke-dasharray:560;animation:draw 3s ease-out both}
-@keyframes turn{to{transform:rotate(360deg)}}
 @keyframes trace{to{stroke-dashoffset:-100}}
 @keyframes draw{from{stroke-dashoffset:560}to{stroke-dashoffset:0}}
 .paused .art *{animation-play-state:paused}
@@ -316,17 +315,55 @@ footer{padding-block:54px 32px;background:#071b3e}
 <path fill="#305daa" d="M273 104H324V135H273Z"/></g></g>
 <g stroke="#092052" stroke-width="4" stroke-linejoin="round">
 <path fill="#092052" d="M132 405H655L610 416H168Z"/>
-<path fill="#91aee1" d="M203 289L250 239L291 225L312 231L356 194L405 220L436 209L503 273Z"/>
-<path fill="#597cbb" d="M248 243L286 232L270 257L356 194L327 251L399 219L416 248L451 231L492 265H229Z"/>
-<path fill="#c6d8f8" d="M213 335H600V380H213Z"/>
-<path fill="#d91e2e" d="M164 243H483L504 214H555V231H518L489 336H217Z"/>
-<path fill="#af1122" d="M194 263H490L475 320H226Z"/>
-<path fill="#d91e2e" d="M219 260h13l13 62h-13Z"/><path fill="#d91e2e" d="M263 260h13l13 62h-13Z"/><path fill="#d91e2e" d="M307 260h13l13 62h-13Z"/><path fill="#d91e2e" d="M351 260h13l13 62h-13Z"/><path fill="#d91e2e" d="M395 260h13l13 62h-13Z"/><path fill="#d91e2e" d="M439 260h13l13 62h-13Z"/>
+<g id="hooklift" stroke-linecap="round">
+ <path fill="#496fa9" d="M198 329H573V360H216L198 349Z"/>
+ <path fill="#173462" d="M209 327H578V338H209Z"/>
+ <path fill="#d8e7ff" d="M188 339H220V357H188Z"/>
+ <path stroke="#f24649" stroke-width="7" d="M192 344V351"/>
+ <path fill="#c7dafa" d="M402 341H493V383H402Z"/>
+ <path stroke="#769ace" stroke-width="5" d="M414 347V378M478 347V378"/>
+ <path fill="#092052" d="M236 333H363L387 355H218Z"/>
+ <g id="lift-cylinder" transform="translate(442 335)">
+  <path id="lift-rod" d="M0 0H130" stroke-width="14"/>
+  <path id="lift-steel" d="M0 0H130" stroke="#dcecff" stroke-width="8"/>
+  <rect x="0" y="-10" width="65" height="20" rx="4" fill="#ef3945"/>
+  <path stroke="#ff8584" stroke-width="3" d="M6 -5H55"/>
+  <circle r="7" fill="#d1e2ff"/>
+ </g>
+ <g id="lift-frame" transform="rotate(-12 220 320)">
+  <path fill="#91b4ea" d="M209 311H335V329H209Z"/>
+  <circle cx="314" cy="321" r="7" fill="#e5eeff"/>
+  <g id="lift-slide">
+   <path fill="#d9e7ff" d="M275 312H449L465 289V230H479V303L456 326H275Z"/>
+   <path stroke="#6386ba" stroke-width="4" d="M336 318H441"/>
+   <path fill="#96132a" d="M181 209H421V302H181Z"/>
+   <path fill="#db2033" d="M187 213H412V293H187Z"/>
+   <path fill="#ab142b" d="M193 221H406V284H193Z"/>
+   <path fill="#ea3541" stroke-width="3" d="M178 210H191V299H178ZM212 212H222V293H212ZM254 212H264V293H254ZM296 212H306V293H296ZM338 212H348V293H338ZM380 212H390V293H380ZM407 204H423V302H407Z"/>
+   <path fill="#ee3847" d="M173 201H425V214H173ZM175 291H425V303H175Z"/>
+   <path d="M179 205H418" stroke="#ff9994" stroke-width="2"/>
+   <path d="M177 231H190M177 274H190" stroke="#e7edfa" stroke-width="5"/>
+   <path stroke="#fff" stroke-width="4" d="M200 297H231M364 297H395"/>
+   <path fill="#769bd0" d="M199 303H422V312H199Z"/>
+   <circle cx="186" cy="310" r="10" fill="#152f5c"/>
+   <circle cx="186" cy="310" r="4" fill="#daebff" stroke="none"/>
+   <path fill="#d5e6ff" d="M422 219L445 230V247L422 262Z"/>
+   <path d="M469 263V241Q469 232 460 232H442Q430 232 433 244Q437 254 448 248" fill="none" stroke-width="17"/>
+   <path d="M469 263V241Q469 232 460 232H442Q430 232 433 244Q437 254 448 248" fill="none" stroke="#9cbbeb" stroke-width="10"/>
+   <circle cx="442" cy="240" r="6" fill="#f15152" stroke-width="3"/>
+   <circle cx="467" cy="302" r="6" fill="#688ac0" stroke-width="3"/>
+  </g>
+ </g>
+ <circle cx="220" cy="320" r="11" fill="#d7e6fc"/>
+ <circle cx="220" cy="320" r="4" fill="#4e6b9b" stroke="none"/>
+ <path fill="#789ad0" d="M488 328V235H498V328Z"/>
+ <path fill="#ffb348" d="M523 240V229Q530 221 537 229V240Z"/>
+</g>
 <path fill="#ffffff" d="M507 342V251Q507 240 520 240H585Q598 240 603 252L627 310V370H605L589 342Z"/>
 <path fill="#1e448c" d="M533 254H586L605 306H560L533 295Z"/>
 <path stroke="#91b7ef" stroke-width="6" d="M550 260l15 37M565 260l14 37"/>
 <path fill="#d91e2e" d="M605 347H638V376H605ZM606 321H627V334H606Z"/>
-<path d="M537 314h15M232 348h70M408 356v23H490V356Z" fill="#4167a9"/>
+<path d="M537 314h15M232 348h70" fill="#4167a9"/>
 <g transform="translate(264 373)"><g class="wheel"><circle r="38" fill="#081a44" stroke="#a3bcf0"/><circle r="24" fill="#d5e4ff"/><circle r="11" fill="#4167a9"/><circle cx="17" r="2" transform="rotate(0)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(45)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(90)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(135)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(180)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(225)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(270)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(315)" stroke="none" fill="#163573"/></g></g><g transform="translate(348 373)"><g class="wheel"><circle r="38" fill="#081a44" stroke="#a3bcf0"/><circle r="24" fill="#d5e4ff"/><circle r="11" fill="#4167a9"/><circle cx="17" r="2" transform="rotate(0)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(45)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(90)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(135)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(180)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(225)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(270)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(315)" stroke="none" fill="#163573"/></g></g><g transform="translate(562 373)"><g class="wheel"><circle r="38" fill="#081a44" stroke="#a3bcf0"/><circle r="24" fill="#d5e4ff"/><circle r="11" fill="#4167a9"/><circle cx="17" r="2" transform="rotate(0)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(45)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(90)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(135)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(180)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(225)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(270)" stroke="none" fill="#163573"/><circle cx="17" r="2" transform="rotate(315)" stroke="none" fill="#163573"/></g></g>
 </g><path class="measure" stroke="#bcd5ff" stroke-width="3" fill="none" d="M176 456H639M187 446l-11 10 11 10M628 446l11 10-11 10M176 434v44M639 434v44"/></svg><button type="button" class="motion" aria-label="Приостановить анимацию" title="Приостановить анимацию">Ⅱ</button></div></div></section>
 <section class="wrap about" id="about">
@@ -396,8 +433,42 @@ for(const [name,url] of [['Устав Ассоциации',config.charter],['П
  row.className='file';link.href=url;link.download='';link.className='btn';link.textContent='Скачать';row.append(name,link);$('#extraDocs').append(row)
 }
 const motion=$('.motion');
+const frame=$('#lift-frame'),slide=$('#lift-slide'),cylinder=$('#lift-cylinder');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let liftTime=1850,previous=0,tickId=0,inView=true;
+function poseLift(angle,distance){
+ const rad=angle*Math.PI/180;
+ const x=220+94*Math.cos(rad)-Math.sin(rad)-442;
+ const y=320+94*Math.sin(rad)+Math.cos(rad)-335;
+ frame.setAttribute('transform','rotate('+angle+' 220 320)');
+ slide.setAttribute('transform','translate('+(-distance)+' 0)');
+ cylinder.setAttribute('transform','translate(442 335) rotate('+(Math.atan2(y,x)*180/Math.PI)+')');
+ const rod='M0 0H'+Math.hypot(x,y);
+ $('#lift-rod').setAttribute('d',rod);
+ $('#lift-steel').setAttribute('d',rod);
+}
+function liftTick(now){
+ if(previous) liftTime=(liftTime+Math.min(now-previous,80))%11900;
+ previous=now;
+ const t=Math.min(liftTime,11900-liftTime);
+ function ease(start,end){
+  const a=Math.max(0,Math.min(1,(t-start)/(end-start)));
+  return a*a*(3-2*a)
+ }
+ poseLift(-32*ease(900,3760),135*ease(2300,5350));
+ tickId=requestAnimationFrame(liftTick)
+}
+function syncLift(){
+ cancelAnimationFrame(tickId);previous=0;
+ if(reduced.matches){poseLift(-13,0);return}
+ if(inView&&!document.hidden&&!$('.hero').classList.contains('paused'))tickId=requestAnimationFrame(liftTick)
+}
+if('IntersectionObserver' in window)new IntersectionObserver(([e])=>{inView=e.isIntersecting;syncLift()}).observe(frame.ownerSVGElement);
+document.addEventListener('visibilitychange',syncLift);
+reduced.addEventListener('change',syncLift);syncLift();
 motion.onclick=()=>{
  const paused=$('.hero').classList.toggle('paused');
+ syncLift();
  motion.textContent=paused?'▶':'Ⅱ';
  motion.title=paused?'Включить анимацию':'Приостановить анимацию';
  motion.setAttribute('aria-label',motion.title)
